@@ -1,0 +1,5 @@
+# Only the page lives here. Files for download go in Releases; no source code, no secrets.
+*
+!.gitignore
+!.gitattributes
+!README.md
