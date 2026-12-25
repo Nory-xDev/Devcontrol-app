@@ -4,18 +4,20 @@
 
 Free. No ads, no account. [العربية بالأسفل ⬇](#العربية)
 
+**[☕ Support the developer on Ko-fi](https://ko-fi.com/noryxdev)**
+
 ## Download
 
 Get both files from the [latest release](https://github.com/NORDINOHDDA/Devcontrol-app/releases/latest):
 
 | File | For |
 |---|---|
-| `DevControl-1.0.apk` | Android phone (Android 7 or newer) |
-| `DevControlPC-1.0.zip` | Windows 10 / 11 PC |
+| `DevControl-1.1.apk` | Android phone (Android 7 or newer) |
+| `DevControlPC-1.1.zip` | Windows 10 / 11 PC |
 
 ## Set up (about 2 minutes)
 
-1. **PC:** unzip `DevControlPC-1.0.zip` into a normal folder and open `DevControlPC.exe`. If Windows asks about the firewall, allow **private networks**.
+1. **PC:** unzip `DevControlPC-1.1.zip` into a normal folder and open `DevControlPC.exe`. If Windows asks about the firewall, allow **private networks**.
 2. **Phone:** open the APK and install it. Android will ask you to allow installing from this source.
 3. Connect the phone and the PC to the **same Wi-Fi / router**.
 4. In the app, type the **pairing code** shown in the PC window. Done: open your game and play.
@@ -38,10 +40,14 @@ Get both files from the [latest release](https://github.com/NORDINOHDDA/Devcontr
 - **Delay:** use 5 GHz Wi-Fi and, if you can, connect the PC to the router with a cable.
 - **USB cable:** optional, and needs Google's [platform-tools](https://developer.android.com/tools/releases/platform-tools) (`adb`).
 
+## Support the project
+
+DevControl is free and every feature works without paying. If it is useful to you, you can leave a small tip: **[ko-fi.com/noryxdev](https://ko-fi.com/noryxdev)**. Thank you!
+
 ## Good to know
 
 - **Online games:** some games or anti-cheat systems do not allow programs that send keyboard and mouse input, and could restrict an account for it. Check your game's rules. You use DevControl at your own risk.
-- **Privacy:** the app talks only to your PC on your own network. It sends nothing to the internet. The PC program sends the phone the name of the open game, so it can switch setups.
+- **Privacy:** the app talks only to your PC on your own network. It sends nothing to the internet (the donate button only opens the Ko-fi page in your browser). The PC program sends the phone the name of the open game, so it can switch setups.
 - The Wi-Fi link is protected by the pairing code but not encrypted. Use it on your home network, not on public Wi-Fi.
 - Not affiliated with any of the games named here.
 
@@ -70,6 +76,10 @@ Get both files from the [latest release](https://github.com/NORDINOHDDA/Devcontr
 
 - **الأزرار لا تعمل في لعبة معينة:** غالباً تعمل اللعبة كمسؤول. أغلق البرنامج، ثم زر يمين عليه ← *تشغيل كمسؤول*.
 - **ويندوز يعرض تحذيراً:** لأن البرنامج غير موقّع بشهادة مدفوعة. إذا حمّلته من هذه الصفحة وتثق به: *More info ← Run anyway*.
+
+### ادعم المشروع
+
+التطبيق مجاني وكل المزايا تعمل بدون دفع. إذا أفادك، يمكنك دعم المطوّر بتبرع صغير: **[ko-fi.com/noryxdev](https://ko-fi.com/noryxdev)**. شكراً لك!
 
 ### تنبيه
 
