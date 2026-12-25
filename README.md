@@ -8,7 +8,7 @@ Free. No ads, no account. [العربية بالأسفل ⬇](#العربية)
 
 ## Download
 
-Get both files from the [latest release](https://github.com/NORDINOHDDA/Devcontrol-app/releases/latest):
+Get both files from the [latest release](https://github.com/Nory-xDev/Devcontrol-app/releases/latest):
 
 | File | For |
 |---|---|
@@ -61,7 +61,7 @@ DevControl is free and every feature works without paying. If it is useful to yo
 
 ### التحميل
 
-حمّل الملفين من [آخر إصدار](https://github.com/NORDINOHDDA/Devcontrol-app/releases/latest): ملف `apk` للهاتف (أندرويد 7 أو أحدث)، وملف `zip` للكمبيوتر (ويندوز 10 أو 11).
+حمّل الملفين من [آخر إصدار](https://github.com/Nory-xDev/Devcontrol-app/releases/latest): ملف `apk` للهاتف (أندرويد 7 أو أحدث)، وملف `zip` للكمبيوتر (ويندوز 10 أو 11).
 
 ### التشغيل
 
